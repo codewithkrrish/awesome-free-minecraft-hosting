@@ -211,6 +211,13 @@ world on one.
   hour, 2–16 GB, from the Aternos team. A 4 GB server costs 4 cents an hour
   while it's online, and nothing while it's off. Good for a weekend event,
   not a daily driver unless you do the maths first.
+- **[PepeHost](https://pepehost.eu/en/)** — a free 7-day test of a paid
+  Premium plan: 3 GB DDR5 RAM, 2.5 vCPU on a Ryzen 9 9950X, 15 GB NVMe,
+  Warsaw, online 24/7 during the test. No card or payment needed to claim
+  it. It can be upgraded to a paid plan at any time; after the 7 days you
+  get 14 days to pay, after that the server may be deleted. Good for
+  checking how a modpack or plugin setup runs on fast hardware; not a free
+  home for a world.
 
 ## Run it yourself, still free
 
